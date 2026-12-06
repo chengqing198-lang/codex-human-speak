@@ -1,0 +1,6 @@
+interface:
+  display_name: "Codex Human Speak"
+  short_description: "Write clear, natural Chinese or English technical and research reports with zero fact drift"
+  default_prompt: "Use $codex-human-speak to report these findings clearly and naturally with exact verified numbers."
+policy:
+  allow_implicit_invocation: true
